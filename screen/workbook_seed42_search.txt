@@ -1,0 +1,19 @@
+306 numeric columns with >= 5 values, 47359 windows of 5 consecutive values, seed 42 normal and uniform draws 0-2999
+windows equal to a + b * draws (largest residual <= 0.0005 and <= 2e-5 of the window's range): 12
+  Ext Fig. 10b-c D8:D12: normal draws 80-84, a = 196.7178, b = 53.9100
+  Ext Fig. 10b-c D9:D13: normal draws 81-85, a = 196.7179, b = 53.9100
+  Ext Fig. 10b-c D10:D14: normal draws 82-86, a = 196.7178, b = 53.9099
+  Ext Fig. 10b-c E7:E11: normal draws 55-59, a = 177.9838, b = 59.6150
+  Ext Fig. 10b-c E8:E12: normal draws 56-60, a = 177.9838, b = 59.6149
+  Ext Fig. 10b-c E9:E13: normal draws 57-61, a = 177.9839, b = 59.6150
+  Ext Fig. 10b-c G4:G8: normal draws 64-68, a = 164.2137, b = 49.5032
+  Ext Fig. 10b-c G5:G9: normal draws 65-69, a = 164.2141, b = 49.5030
+  Ext Fig. 10b-c G6:G10: normal draws 66-70, a = 164.2140, b = 49.5029
+  Ext Fig. 10b-c G7:G11: normal draws 67-71, a = 164.2141, b = 49.5027
+  Ext Fig. 10b-c G8:G12: normal draws 68-72, a = 164.2139, b = 49.5027
+  Ext Fig. 10b-c G9:G13: normal draws 69-73, a = 164.2139, b = 49.5027
+
+Best single line a + b * draw (seed-42 normal draws 0-999) through the other columns of 'Ext Fig. 10b-c'
+  A 'wild type': at most 4 of 12 cells on one line (the two cells that define it included)
+  B 'side-IInull': at most 4 of 12 cells on one line (the two cells that define it included)
+  F 'Control GD': at most 3 of 14 cells on one line (the two cells that define it included)
